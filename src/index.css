@@ -1,0 +1,172 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  background: #0f172a;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #00e5ff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00e5ff;
+}
+
+/* BUTTON */
+.btn {
+  background: linear-gradient(45deg, #00e5ff, #7c4dff);
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+  background: radial-gradient(circle, #1e3a8a, #0f172a);
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.hero span {
+  color: #00e5ff;
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 20px;
+}
+
+/* SECTION */
+.section {
+  padding: 120px 50px;
+  text-align: center;
+}
+
+/* spacing between sections */
+.section + .section {
+  margin-top: 20px;
+}
+
+.section h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #00e5ff;
+}
+.section p{
+  text-align: justify;
+  font-size:medium;
+  word-spacing: 5px;
+  line-height: 1.7;
+}
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* CARDS */
+.card,
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+  transition: 0.4s;
+}
+
+.card:hover,
+.project-card:hover {
+  transform: translateY(-10px);
+  background: rgba(0, 229, 255, 0.1);
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  margin: auto;
+  gap: 15px;
+}
+
+input,
+textarea {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+/* BUTTON */
+button {
+  padding: 15px;
+  border: none;
+  background: #00e5ff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00bcd4;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: black;
+  margin-top: 50px;
+}
+
