@@ -122,16 +122,19 @@ export default function App() {
         GitHub
       </a>
     </div>
+     {/* 5 */}
+    <div className="project-card">
+      <h3>Personal Portfolio</h3>
+    
 
-
-
-
-          <div className="project-card">
-            Portfolio Website
-          </div>
-
-          
-
+      <a
+        href="https://github.com/Parimaladevi-A/personal-portfolio"
+        target="_blank"
+        className="btn"
+      >
+        GitHub
+      </a>
+    </div>
           
         </div>
       </section>
